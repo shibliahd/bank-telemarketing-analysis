@@ -1,5 +1,7 @@
 # Bank Telemarketing Analysis
 
+**📊 [Live interactive dashboard](https://shibliahd.github.io/dashboards/bank/)**: filter the data and hover any chart.
+
 A Portuguese bank phoned customers to sell a term deposit. Who said yes, and when did extra calls stop paying off? I worked in sales for years, so this is a question about sales effort: where to spend the team's time.
 
 **Tools:** MySQL (CASE bands, `RANK()`, `SUM() OVER`, `UNION ALL`) · Python for charts
